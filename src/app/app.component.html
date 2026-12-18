@@ -1,0 +1,23 @@
+<a class="skip-link" href="#main-content">Skip to content</a>
+<header class="site-header">
+  <nav class="container site-nav" aria-label="Main navigation">
+    <a class="brand" routerLink="/" aria-label="Portfolio home">
+      <span class="brand-mark">P<span>.</span></span>
+      <span>PORTFOLIO <small>PERSONAL SPACE</small></span>
+    </a>
+    <div class="nav-links">
+      <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }" ariaCurrentWhenActive="page">Home</a>
+      <a routerLink="/about" routerLinkActive="active" ariaCurrentWhenActive="page">About</a>
+      <a routerLink="/projects" routerLinkActive="active" ariaCurrentWhenActive="page">Projects</a>
+      <a routerLink="/experience" routerLinkActive="active" ariaCurrentWhenActive="page">Experience</a>
+      <a class="nav-resume" routerLink="/resume" routerLinkActive="active" ariaCurrentWhenActive="page">Resume <span aria-hidden="true">↗</span></a>
+    </div>
+  </nav>
+</header>
+<main id="main-content"><router-outlet /></main>
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <span><strong>Portfolio<span class="accent">.</span></strong> A space for work &amp; ideas.</span>
+    <span>Built with intention <span class="accent">✳</span></span>
+  </div>
+</footer>

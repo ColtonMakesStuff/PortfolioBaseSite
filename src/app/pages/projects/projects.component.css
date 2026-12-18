@@ -1,0 +1,5 @@
+.project-card { padding: 1rem; }
+.project-art { display: flex; height: 220px; align-items: flex-start; justify-content: space-between; margin-bottom: 1.5rem; padding: 1.3rem; background: #dce5d8; color: #536d52; font-size: .75rem; font-weight: 700; }
+.project-art span { align-self: center; margin: auto; font-size: 5rem; font-weight: 400; }
+.project-art.alternate { background: #eee8dc; color: #9c8b70; }
+.project-card h2, .project-card p { margin-right: .5rem; margin-left: .5rem; }
