@@ -1,0 +1,5 @@
+.about-story h2 { margin: 2rem 0 1rem; font-size: 2rem; }
+.about-story p:last-child { max-width: 540px; margin-bottom: 0; }
+.about-aside { display: flex; min-height: 260px; height: 100%; flex-direction: column; justify-content: space-between; padding: 2rem; background: #dce5d8; color: #405b41; }
+.about-aside span { font-size: 2rem; }
+.about-aside p { margin: 0; font-size: 1.4rem; line-height: 1.4; }

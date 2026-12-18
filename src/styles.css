@@ -1,0 +1,19 @@
+:root { --ink: #202a23; --muted: #737d74; --accent: #a9c797; --line: #e0e5dc; }
+body { margin: 0; background: #faf9f6; color: var(--ink); font-family: Arial, Helvetica, sans-serif; -webkit-font-smoothing: antialiased; }
+.container { max-width: 1180px; }
+a:focus-visible { outline: 3px solid #6c9260; outline-offset: 4px; }
+.accent { color: #87aa78; }
+.eyebrow { margin: 0; color: #71816e; font-size: .66rem; font-weight: 800; letter-spacing: .16em; }
+.status-dot { display: inline-block; width: 7px; height: 7px; margin-right: .4rem; border-radius: 50%; background: #87aa78; vertical-align: middle; }
+.btn-portfolio { padding: .9rem 1.2rem; border-radius: 6px; background: var(--ink); font-size: .85rem; font-weight: 700; }
+.text-link { color: var(--ink); font-size: .85rem; font-weight: 700; text-decoration: none; }
+.text-link span { margin-left: .5rem; }
+.page { min-height: 65vh; padding-top: 6rem; padding-bottom: 7rem; }
+.page-header { max-width: 730px; margin-bottom: 4rem; }
+.page-header h1 { margin: 1.2rem 0; font-size: clamp(3rem, 6vw, 5rem); font-weight: 700; letter-spacing: -.06em; line-height: 1.05; }
+.page-header > p:last-child { max-width: 620px; color: var(--muted); font-size: 1.05rem; line-height: 1.8; }
+.content-card { height: 100%; padding: 2rem; border: 1px solid var(--line); border-radius: 4px; background: #fff; }
+.content-card h2, .content-card h3 { font-size: 1.3rem; letter-spacing: -.03em; }
+.content-card p { color: var(--muted); line-height: 1.7; }
+.placeholder-label { color: #71816e; font-size: .65rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
+@media (max-width: 767px) { .page { padding-top: 4rem; padding-bottom: 5rem; } .page-header { margin-bottom: 2.5rem; } }

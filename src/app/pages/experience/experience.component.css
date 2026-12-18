@@ -1,0 +1,7 @@
+.experience-list { border-top: 1px solid var(--line); }
+.experience-item { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; padding: 2rem 0; border-bottom: 1px solid var(--line); }
+.experience-item h2 { margin: .8rem 0 .4rem; font-size: 1.4rem; }
+.experience-item p { color: var(--muted); line-height: 1.7; }
+.experience-item .placeholder-label { color: #71816e; }
+.experience-place { font-size: .85rem; }
+@media (max-width: 767px) { .experience-item { grid-template-columns: 1fr; gap: .5rem; } }
